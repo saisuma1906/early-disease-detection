@@ -2,7 +2,6 @@
 
 > Predict the likelihood of Heart Disease, Diabetes, and COVID-19 ICU admission using five machine learning models with automated best-model selection and patient risk scoring.
 
-**CS542 Machine Learning — Fall 2025** | Group 1: Yasesvi Reddy Pebbeti, Sai Suma Chandana Bolla, Sowmya Galanki
 
 ---
 
