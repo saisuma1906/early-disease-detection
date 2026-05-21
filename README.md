@@ -17,6 +17,48 @@
 
 ---
 
+## Heart Disease
+
+### Model Comparison
+![Heart F1 Comparison](results/heart_f1_comparison.png)
+![Heart ROC-AUC Comparison](results/heart_roc_auc_comparison.png)
+
+### ROC Curves — All Models
+![Heart ROC Curves](results/heart_roc_curves.png)
+
+### Confusion Matrix — Best Model (SVM)
+![Heart Confusion Matrix](results/heart_confusion_matrix.png)
+
+---
+
+## Diabetes
+
+### Model Comparison
+![Diabetes F1 Comparison](results/diabetes_f1_comparison.png)
+![Diabetes ROC-AUC Comparison](results/diabetes_roc_auc_comparison.png)
+
+### ROC Curves — All Models
+![Diabetes ROC Curves](results/diabetes_roc_curves.png)
+
+### Confusion Matrix — Best Model (Logistic Regression)
+![Diabetes Confusion Matrix](results/diabetes_confusion_matrix.png)
+
+---
+
+## COVID-19 ICU Risk
+
+### Model Comparison
+![COVID F1 Comparison](results/covid_f1_comparison.png)
+![COVID ROC-AUC Comparison](results/covid_roc_auc_comparison.png)
+
+### ROC Curves — All Models
+![COVID ROC Curves](results/covid_roc_curves.png)
+
+### Confusion Matrix — Best Model (Random Forest)
+![COVID Confusion Matrix](results/covid_confusion_matrix.png)
+
+---
+
 ## Diseases & Datasets
 
 | Disease | Dataset | Samples | Features |
@@ -52,16 +94,6 @@ Risk Prediction for new patient input
 
 ---
 
-## Models Compared (per disease)
-
-- Logistic Regression
-- Support Vector Machine (SVM)
-- K-Nearest Neighbors (KNN)
-- Decision Tree
-- Random Forest (200 estimators)
-
----
-
 ## Risk Prediction Output
 
 Each disease module includes a real-time risk scorer:
@@ -83,7 +115,7 @@ Interpretation: Low ICU risk. Standard monitoring recommended.
 ## How to Run
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/early-disease-detection.git
+git clone https://github.com/saisuma1906/early-disease-detection.git
 cd early-disease-detection
 pip install -r requirements.txt
 jupyter notebook Early_Disease_Detection_ML.ipynb
